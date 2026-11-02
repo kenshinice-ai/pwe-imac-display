@@ -36,7 +36,7 @@
 
 ## 阶段
 
-- **[阶段] 内测** — 下一步：Lee 把 Windows 0.1 发给一两位测试者 · 负责：Lee · 卡在：没有；1.2 暂缓 · 自 2026-11-01
+- **[阶段] 维护** — 下一步：Lee 把 Windows 0.1 发给一两位测试者 · 负责：Lee · 卡在：恢复 1.1.1 下载等 Lee 通知 · 自 2026-11-01
 
 ## 宣发
 
@@ -45,20 +45,18 @@
 - **[已发] GitHub Discussions · 2026-10-29 · 想在 Windows 电脑上用 PWE Screen Encore 吗？** — https://github.com/kenshinice-ai/pwe-imac-display/discussions/1 ，只问需求、不承诺；T+60（约 2026-12-27）复盘时抄 👍 和留言 · 数据：未抄
 - **[已发] GitHub · 2026-10-29 · PWE Screen Encore 1.1.1** — https://github.com/kenshinice-ai/pwe-imac-display/releases/tag/pwe-1.1.1 · 数据：未抄
 - **[已发] 官网 · 2026-10-29 · /screenencore/guide 使用说明（中英）** — 工具站 main 85e4a92，Cloudflare 448411c1，PWE Assist 知识 4515452；Mac 会话核对线上页：200、10 节、配对码一步在、没有局域网和加密的字 · 数据：未抄
-- **[已发] LinkedIn · 2026-10-28 · PWE Screen Encore 1.1.0** — Lee 提前到当天约 15:12 发；配实拍 P0；21:00 产品片公开后 Lee 在第一条评论贴 youtu.be/CYHKZ5LTn34 · 数据：LinkedIn 会话抄
+- **[已发] LinkedIn · 2026-10-30 · Screen Encore 英文产品片** — https://www.linkedin.com/feed/update/urn:li:activity:7521685055623180291/ ，08:31 墨尔本发出 · 数据：见下一条
+- **[数据] LinkedIn · 2026-11-01 抄** — 曝光 27 · 观看 9（平均 6 秒） · 涨粉 未抄 · 触达 20 人，74% 非关注者，0 反应 0 评论 · LinkedIn 管理会话
 - **[已发] YouTube · 2026-10-28 · ENCORE001 产品片** — https://youtu.be/CYHKZ5LTn34 ，「PWE 工具」播放列表；2026-10-29 说明栏补了正式版插拔实测 3.2–4.9 秒（Lee 同意）· 数据：未抄
-- **[排队] LinkedIn · 英文产品片 1 条** — 已定时 2026-10-30 08:30 墨尔本（Lee 在 LinkedIn 会话说「发，10-30 8:30」）；视频用 720p（浏览器上传限 10 MB）；正文末尾链接 /screenencore/；草稿在 PWE-Desk `docs/linkedin/2026-10-30-screen-encore-film.md` · 发出后 LinkedIn 会话回报链接
 - **[排队] 微信、小红书、V2EX · 3 条** — 草稿在宣发简报附录 A · 等 10-28 发布后由 Lee 发
 
 ## 等 Lee
 
-- **[决定] 仓库 README 第 16 行的下载入口要不要改** — 推荐：换成暂停说明，随下一次推送 main 上线 · 不改，链接只落到空的 Releases 列表 · 自 2026-11-01
-- **[动手] 看测试包 f 的「关于」和信，再用手机扫 PayPal 码** — 看 N3；扫码只看收款人是不是 Lee，不付款 · 不看就不算信的文字定稿 · 自 2026-11-01
-- **[动手] 删掉「快捷指令」里的测试项 Disconnect** — 在测试 MacBook 上删，它还绑着测试用的键 · 不删，这个键还会断开连接 · 自 2026-10-31
 - **[动手] GitHub Sponsors 审核通过后打开仓库的 Sponsorships 开关** — 资料已提交，2026-10-22 状态 Pending（GitHub 审核中）；通过后 GitHub 会发邮件，Lee 到仓库 Settings › General › Features 勾选 Sponsorships · 不开则仓库页没有赞助入口（支持页另由工具站会话放出按钮）· 自 2026-10-21
 - **[给料] 更多真机照片** — Lee 之后拍（2026-10-22）：小红书要 iMac 亮屏正面、一根线的特写；关掉屏幕共享、用中文界面 · 不拍则小红书只能用效果图和截图 · 自 2026-10-21
-- **[决定] 1.2 什么时候发** — 暂缓，等 Lee 确认（2026-10-31）· 不定就不打公证包 · 自 2026-10-31
 - **[动手] 把 Windows 0.1 发给一两位测试者** — iCloud Drive `PWE/Screen Encore Windows 内测 0.1/` 里的六个文件一起发（2026-11-01 核对） · 不发就得不到第二台电脑的结果 · 自 2026-11-01
+- **[决定] 什么时候恢复 1.1.1 下载** — 推荐：Lee 通知后恢复 GitHub、Homebrew 和工具站，撤掉暂停说明 · 不定，公开版一直下载不到，README 第 16 行的链接也落空 · 自 2026-11-01
+- **[决定] 网线直连要不要补测** — 推荐：1.2 不补测，这个功能默认关；这一轮写的是「未测」 · 不补测，发出去的网线功能就没有这一轮的真机结果 · 自 2026-10-31
 
 ## GitHub Sponsors 跟进（2026-10-22 起）
 
