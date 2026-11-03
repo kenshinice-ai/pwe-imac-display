@@ -52,7 +52,7 @@
 
 ## 等 Lee
 
-- **[动手] GitHub Sponsors 审核通过后打开仓库的 Sponsorships 开关** — 资料已提交，2026-10-22 状态 Pending（GitHub 审核中）；通过后 GitHub 会发邮件，Lee 到仓库 Settings › General › Features 勾选 Sponsorships · 不开则仓库页没有赞助入口（支持页另由工具站会话放出按钮）· 自 2026-10-21
+- **[动手] 打开仓库的 Sponsorships 开关** — Sponsors 2026-11-03 已通过；Lee 到仓库 Settings › General › Features 勾选 Sponsorships（`FUNDING.yml` 已有 GitHub Sponsors 一行，origin 6ff6c70） · 不勾则仓库页没有 Sponsor 按钮 · 自 2026-10-21
 - **[给料] 更多真机照片** — Lee 之后拍（2026-10-22）：小红书要 iMac 亮屏正面、一根线的特写；关掉屏幕共享、用中文界面 · 不拍则小红书只能用效果图和截图 · 自 2026-10-21
 - **[动手] 把 Windows 0.1 发给一两位测试者** — iCloud Drive `PWE/Screen Encore Windows 内测 0.1/` 里的六个文件一起发（2026-11-01 核对） · 不发就得不到第二台电脑的结果 · 自 2026-11-01
 - **[决定] 什么时候恢复 1.1.1 下载** — 推荐：Lee 通知后恢复 GitHub、Homebrew 和工具站，撤掉暂停说明 · 不定，公开版一直下载不到，README 第 16 行的链接也落空 · 自 2026-11-01
